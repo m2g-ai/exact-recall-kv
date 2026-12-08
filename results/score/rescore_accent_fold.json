@@ -1,0 +1,36 @@
+[
+ {
+  "file": "probe_q35_test_m4k4.json",
+  "doc": "test-en-16000-1",
+  "item": 17,
+  "type": "F",
+  "before": false,
+  "after": true,
+  "gold": [
+   "Bogotá",
+   "Turin",
+   "Valparaíso",
+   "Calgary",
+   "Perth",
+   "Kyoto"
+  ],
+  "out": "Coldharbor initiative: Yusuf Santoro, Turin, 95\nBrightwater initiative: Farid Castellan, Kyoto, 60\nFairhaven initiative: Wendel Quigley, Perth, 92\nNorthgate initiative: Oscar Vasquez, Valparaiso, 78\nHighmoor initiative: Hugo Thackeray, Calgary, 49\nBlackthorn initiative: Mira Castellan, Bogota, 48"
+ },
+ {
+  "file": "probe_q3vl_test_B64m4k8W256a1u.json",
+  "doc": "test-en-16000-3",
+  "item": 17,
+  "type": "F",
+  "before": false,
+  "after": true,
+  "gold": [
+   "Kyoto",
+   "Mombasa",
+   "Santiago",
+   "Turin",
+   "Kraków",
+   "Osaka"
+  ],
+  "out": "Riverbend: Ines Lindqvist, Kyoto, 39\nNorthgate: Oskar Whitlock, Turin, 82\nSunfield: Hugo Novak, Mombasa, 81\nOakhollow: Quentin Iversen, Osaka, 92\nRedcliff: Jonas Fairweather, Santiago, 91\nSilverton: Alma Brankovic, Krakow, 55"
+ }
+]

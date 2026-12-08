@@ -1,0 +1,26 @@
+ExactRecall-KV
+Copyright 2026 the ExactRecall-KV authors (Chin-Chen Chueh, Yu-Tien Huang, Tsung-Ju Fei)
+
+This software accompanies the paper
+"When Perplexity Misleads: Error Cancellation and Silent Corruption in KV Cache Compression".
+DOI: 10.5281/zenodo.24965163 (https://doi.org/10.5281/zenodo.24965163)
+https://github.com/m2g-ai/exact-recall-kv
+If you use this software, the benchmark or the results, please cite the paper (CITATION.cff, README.md "How to cite").
+
+Licences in this repository
+- Source code (bench/, baselines/, data/*.py, data/*.sh) and documentation: Apache License, Version 2.0 (LICENSE).
+  Every source file carries an SPDX-License-Identifier line.
+- Dataset (data/test/, data/SOURCES.tsv, data/README.md) and result files (results/): not covered by the Apache
+  licence. They are released under CC BY-SA 4.0 with the attribution required in data/README.md; they contain text
+  from Wikipedia (via WikiText-2) and from Project Gutenberg eBooks #24264 and #23962.
+
+Third-party code
+- baselines/gguf_load.py: the K-quant block unpacking (_scale_min, unpack) is adapted from gguf-py
+  (gguf/quants.py, https://github.com/ggml-org/llama.cpp), MIT License, Copyright (c) 2023 Georgi Gerganov.
+  The licence text is in third_party/gguf-py-LICENSE.
+- baselines/core.py: the attention forward it swaps into the model follows the Qwen3.5 / Llama attention code of
+  Hugging Face transformers (Apache License 2.0, Copyright The HuggingFace Team) and imports transformers'
+  apply_rotary_pos_emb. transformers, torch, numpy and gguf are runtime dependencies and are not included here.
+
+Not included: the source texts (fetched by data/fetch_sources.py), the Loghub logs (Zenodo record 8196385,
+CC BY 4.0; fetched by data/fetch_loghub.sh), model weights.

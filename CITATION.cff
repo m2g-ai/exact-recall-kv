@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use the benchmark, the dataset, the scorer, the code or the results, please cite the paper below. The dataset (CC BY-SA 4.0) also requires the attribution in data/README.md."
+title: "ExactRecall-KV"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/m2g-ai/exact-recall-kv"
+url: "https://huggingface.co/datasets/m2g-ai/exact-recall-kv"
+authors:
+  - family-names: Chueh
+    given-names: Chin-Chen
+    affiliation: "M2Group / Mitsusen"
+  - family-names: Huang
+    given-names: Yu-Tien
+    affiliation: "M2Group / Mitsusen"
+  - family-names: Fei
+    given-names: Tsung-Ju
+    affiliation: "M2Group / MOOOORE"
+preferred-citation:
+  type: article
+  title: "When Perplexity Misleads: Error Cancellation and Silent Corruption in KV Cache Compression"
+  year: 2026
+  authors:
+    - family-names: Chueh
+      given-names: Chin-Chen
+      affiliation: "M2Group / Mitsusen"
+    - family-names: Huang
+      given-names: Yu-Tien
+      affiliation: "M2Group / Mitsusen"
+    - family-names: Fei
+      given-names: Tsung-Ju
+      affiliation: "M2Group / MOOOORE"
+  doi: "10.5281/zenodo.24965163"
+  url: "https://doi.org/10.5281/zenodo.24965163"

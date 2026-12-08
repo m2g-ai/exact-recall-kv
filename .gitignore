@@ -1,0 +1,18 @@
+# local only (release notes and check scripts of the person assembling the tree; they hold local paths)
+RELEASE-CHECK.md
+release-check/
+# source texts are fetched, never committed (data/fetch_sources.py, data/fetch_loghub.sh)
+data/sources/
+# model folders and run outputs
+models/
+out/
+score_out/
+*.pt
+*.npy
+*.gguf
+*.safetensors
+# Python build junk
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/

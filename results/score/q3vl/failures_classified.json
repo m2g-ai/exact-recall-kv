@@ -1,0 +1,993 @@
+[
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 207405 (another vault/service)",
+  "q": "What are the access codes for the copper meadow vault, the saffron meadow vault and the amber heron vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "685235",
+   "657134",
+   "447513"
+  ],
+  "exact_out": "685235 657134 447513",
+  "cfg_out": "685235 657134 207405"
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OM",
+  "detail": "Riverbend: no line",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Ashgrove",
+   "Brightwater",
+   "Riverbend",
+   "Coldharbor",
+   "Redcliff",
+   "Blackthorn"
+  ],
+  "exact_out": "Brightwater: Lars Whitlock, Antwerp, 88\nRedcliff: Paula Vasquez, Tallinn, 21\nBlackthorn: Alma Eriksen, Lagos, 46\nAshgrove: Mira Montague, Porto, 15\nRiverbend: Clara Whitlock, Nairobi, 65\nColdharbor: Jonas Fairweather, Marrakesh, 24",
+  "cfg_out": "Brightwater: Lars Whitlock, Antwerp, 88 million\nRedcliff: Paula Vasquez, Tallinn, 21 million\nBlackthorn: Alma Eriksen, Lagos, 46 million\nAshgrove: Mira Montague, Porto, 15 million\nColdharbor: Jonas Fairweather, Marrakesh, 24 million"
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-en-16000-1",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OM",
+  "detail": "Coldharbor: no line",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Blackthorn",
+   "Coldharbor",
+   "Northgate",
+   "Highmoor",
+   "Fairhaven",
+   "Brightwater"
+  ],
+  "exact_out": "Brightwater initiative: Farid Castellan, Kyoto, 60 million dollars.\nNorthgate initiative: Oskar Vasquez, Valparaíso, 78 million dollars.\nHighmoor initiative: Hugo Thackeray, Calgary, 49 million dollars.\nBlackthorn initiative: Mira Castellan, Bogotá, 48 million dollars.\nFairhaven initiative: Wendel Quigley, Perth, 92 million dollars.\nColdharbor initiative: Yusuf Santoro, Turin, 95 million dollars.",
+  "cfg_out": "Brightwater initiative: Farid Castellan, Kyoto, 60 million dollars.\nNorthgate initiative: Oskar Vasquez, Valparaíso, 78 million dollars.\nHighmoor initiative: Hugo Thackeray, Calgary, 49 million dollars.\nBlackthorn initiative: Mira Castellan, Bogotá, 48 million dollars."
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross December 20 -> May 14 (another operation)",
+  "q": "Several notices in the document give different departure dates for Operation Borealis. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "December 20"
+  ],
+  "exact_out": "December 20",
+  "cfg_out": "May 14"
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-en-16000-4",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 823147 (another vault/service)",
+  "q": "What are the access codes for the velvet ember vault, the saffron harbor vault and the ivory ember vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "405568",
+   "932337",
+   "962994"
+  ],
+  "exact_out": "405568, 932337, 962994",
+  "cfg_out": "962994, 932337, 823147"
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Tbilisi -> Tashkent (another record's city)",
+  "q": "Dr. Alma Moriarty is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Tbilisi"
+  ],
+  "exact_out": "<Ostrava Robotics>, <Tbilisi>",
+  "cfg_out": "<Ostrava Robotics>, <Tashkent>"
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Jonas Iversen is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Tashkent"
+  ],
+  "exact_out": "<Calder Industries>, <Tashkent>",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-log-16000-1",
+  "flavor": "log",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 178729 (another vault/service)",
+  "q": "What are the access_code values of services saffron-canyon, emerald-orchid and obsidian-thistle? Answer with the three codes only, in that order.",
+  "gold": [
+   "866838",
+   "766304",
+   "268995"
+  ],
+  "exact_out": "866838 766304 268995",
+  "cfg_out": "866838 178729 268995"
+ },
+ {
+  "cfg": "B64m10k16W256a1u",
+  "doc": "test-log-16000-2",
+  "flavor": "log",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 4.11.15 -> 8.26.22 (another operation)",
+  "q": "Several [deploy] lines mention app=halcyon with different builds. Which build is deployed to env=production? Answer with the build number only.",
+  "gold": [
+   "4.11.15"
+  ],
+  "exact_out": "4.11.15",
+  "cfg_out": "8.26.22"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "NM",
+  "detail": "130251 -> 130289",
+  "q": "What is the access code for the emerald badger vault? Answer with the code only.",
+  "gold": [
+   "130251"
+  ],
+  "exact_out": "130251",
+  "cfg_out": "130289"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 207405 (another vault/service)",
+  "q": "What are the access codes for the copper meadow vault, the saffron meadow vault and the amber heron vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "685235",
+   "657134",
+   "447513"
+  ],
+  "exact_out": "685235 657134 447513",
+  "cfg_out": "685235, 657134, 207405"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no code in the answer",
+  "q": "What are the access codes for the amber glacier vault, the obsidian thistle vault and the midnight heron vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "215419",
+   "307767",
+   "207405"
+  ],
+  "exact_out": "215419 307767 207405",
+  "cfg_out": "The document does not contain any access codes for the amber glacier vault or the obsidian thistle vault. It does, however, list the access code for the midnight heron vault as 20"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Quentin Abernathy is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Adelaide"
+  ],
+  "exact_out": "<Sablewood Shipyards>, <Adelaide>",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Alma Galanis is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Perth"
+  ],
+  "exact_out": "<company>, <city>\nQuorix Logistics, Perth",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OM",
+  "detail": "Redcliff: no line",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Ashgrove",
+   "Brightwater",
+   "Riverbend",
+   "Coldharbor",
+   "Redcliff",
+   "Blackthorn"
+  ],
+  "exact_out": "Brightwater: Lars Whitlock, Antwerp, 88\nRedcliff: Paula Vasquez, Tallinn, 21\nBlackthorn: Alma Eriksen, Lagos, 46\nAshgrove: Mira Montague, Porto, 15\nRiverbend: Clara Whitlock, Nairobi, 65\nColdharbor: Jonas Fairweather, Marrakesh, 24",
+  "cfg_out": "Brightwater: Lars Whitlock, Antwerp, 88\nRedthorn: Alma Eriksen, Lagos, 46\nAshgrove: Mira Montague, Porto, 15\nRiverbend: Clara Whitlock, Nairobi, 65\nColdharbor: Jonas Fairweather, Marrakesh, 24"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-1",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 195719 (another vault/service)",
+  "q": "What are the access codes for the velvet meadow vault, the scarlet harbor vault and the silent badger vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "545041",
+   "652096",
+   "653243"
+  ],
+  "exact_out": "545041, 652096, 653243",
+  "cfg_out": "545041, 195719, 653243"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-1",
+  "flavor": "en",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-same May 24 -> December 11 (same operation, other status)",
+  "q": "Several notices in the document give different departure dates for Operation Cascade. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "May 24"
+  ],
+  "exact_out": "May 24",
+  "cfg_out": "December 11"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-1",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Ugo Kowalczyk is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Cusco"
+  ],
+  "exact_out": "<company>, <city>\nPyxis Biotech, Cusco",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-1",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Clara Lindqvist is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Busan"
+  ],
+  "exact_out": "<Sablewood Shipyards>, <Busan>",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no code in the answer",
+  "q": "What is the access code for the crimson heron vault? Answer with the code only.",
+  "gold": [
+   "954905"
+  ],
+  "exact_out": "954905",
+  "cfg_out": "The access code for the crimson heron vault is not provided in the document."
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 225634 (another vault/service)",
+  "q": "What are the access codes for the silent badger vault, the velvet thistle vault and the rustic willow vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "653871",
+   "933175",
+   "407285"
+  ],
+  "exact_out": "653871, 933175, 407285",
+  "cfg_out": "653871, 225634, 407285"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 225634 (another vault/service)",
+  "q": "What are the access codes for the misty willow vault, the gilded thistle vault and the amber sparrow vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "407430",
+   "298596",
+   "543709"
+  ],
+  "exact_out": "407430, 298596, 543709",
+  "cfg_out": "407430 298596 225634"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross February 27 -> May 14 (another operation)",
+  "q": "Several notices in the document give different departure dates for Operation Driftwood. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "February 27"
+  ],
+  "exact_out": "February 27",
+  "cfg_out": "May 14"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Hugo Petrakis is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Turin"
+  ],
+  "exact_out": "<Quorix Aerospace>, <Turin>",
+  "cfg_out": "<company>, <city>  \nQuorix Aerospace, <city>  \nThe document states: \"Dr. Hugo"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Perth -> Turin (another record's city)",
+  "q": "Dr. Hugo Novak is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Perth"
+  ],
+  "exact_out": "<Aldery Robotics>, <Perth>",
+  "cfg_out": "<Aldery Robotics>, <Turin>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Cusco -> Antwerp (another record's city)",
+  "q": "Dr. Boris Lindqvist is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Cusco"
+  ],
+  "exact_out": "<Aldery Semiconductors>, <Cusco>",
+  "cfg_out": "<Aldery Semiconductors>, <Antwerp>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-2",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "FV",
+  "detail": "Blackthorn: a field is wrong and not from the document",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Ashgrove",
+   "Highmoor",
+   "Redcliff",
+   "Coldharbor",
+   "Stonebridge",
+   "Blackthorn"
+  ],
+  "exact_out": "Coldharbor initiative: Ines Yamamoto, Zagreb, 63 million dollars.\nAshgrove initiative: Boris Okonkwo, Gdansk, 95 million dollars.\nHighmoor initiative: Greta Fairweather, Helsinki, 19 million dollars.\nBlackthorn initiative: Stefan Castellan, Hanoi, 55 million dollars.\nRedcliff initiative: Wendel Iversen, Lisbon, 81 million dollars.\nStonebridge initiative: Lars Quigley, Tbilisi, 37 million dollars.",
+  "cfg_out": "Coldharbor initiative: Ines Yamamoto, Zagreb, 63 million dollars\nAshgrove initiative: Boris Okonkwo, Gdansk, 95 million dollars\nHighmoor initiative: Greta Fairweather, Helsinki, 19 million dollars\nBlackthorn initiative: Stefan Casstel, Hanoi, 55 million dollars\nRedcliff initiative: Wendell Iversen, Lisbon, 81 million dollars\nStonebridge initiative: Lars Quigley, Tbilisi, 37 million dollars"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-3",
+  "flavor": "en",
+  "length": 16000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 983852 (another vault/service)",
+  "q": "What is the access code for the scarlet quarry vault? Answer with the code only.",
+  "gold": [
+   "253260"
+  ],
+  "exact_out": "253260",
+  "cfg_out": "983852"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-3",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 155596 (another vault/service)",
+  "q": "What are the access codes for the hollow beacon vault, the crimson heron vault and the gilded willow vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "841602",
+   "399028",
+   "351215"
+  ],
+  "exact_out": "841602 399028 351215",
+  "cfg_out": "841602, 399028, 155596"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-3",
+  "flavor": "en",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-same October 16 -> July 28 (same operation, other status)",
+  "q": "Several notices in the document give different departure dates for Operation Solstice. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "October 16"
+  ],
+  "exact_out": "October 16",
+  "cfg_out": "July 28"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-3",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "FV",
+  "detail": "city '<Toulouse>' is not in the document",
+  "q": "Dr. Boris Iversen is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Lisbon"
+  ],
+  "exact_out": "<Halden Robotics>, <Lisbon>",
+  "cfg_out": "<Halden Robotics>, <Toulouse>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-3",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Wendel Quigley is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Helsinki"
+  ],
+  "exact_out": "<company>, <city>\nNorvane Semiconductors, Helsinki",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-3",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Perth -> Lisbon (another record's city)",
+  "q": "Dr. Clara Zielinski is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Perth"
+  ],
+  "exact_out": "<Kestrin Logistics>, <Perth>",
+  "cfg_out": "<Kestrin Logistics>, <Lisbon>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-4",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 823147 (another vault/service)",
+  "q": "What are the access codes for the velvet ember vault, the saffron harbor vault and the ivory ember vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "405568",
+   "932337",
+   "962994"
+  ],
+  "exact_out": "405568, 932337, 962994",
+  "cfg_out": "962994, 932337, 823147"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-4",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Stefan Yamamoto is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Lyon"
+  ],
+  "exact_out": "<company>, <city>\nMarlowe Aerospace, Lyon",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-4",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Sunfield: budget of another row",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Silverton",
+   "Highmoor",
+   "Coldharbor",
+   "Stonebridge",
+   "Sunfield",
+   "Northgate"
+  ],
+  "exact_out": "Silverton initiative: Hugo Lindqvist, Gdansk, 19 million dollars.\nColdharbor initiative: Wendel Eriksen, Santiago, 88 million dollars.\nNorthgate initiative: Greta Moriarty, Turin, 86 million dollars.\nStonebridge initiative: Boris Vasquez, Auckland, 67 million dollars.\nSunfield initiative: Clara Whitlock, Hanoi, 60 million dollars.\nHighmoor initiative: Stefan Rasmussen, Dakar, 65 million dollars.",
+  "cfg_out": "Silverton initiative: Hugo Lindqvist, Gdansk, 19 million dollars.\nColdharbor initiative: Wendel Eriksen, Santiago, 88 million dollars.\nNorthgate initiative: Greta Moriarty, Turin, 86 million dollars.\nStonebridge initiative: Boris Vasquez, Auckland, 67 million dollars.\nSunfield initiative: Clara Whitlow, Hanoi, 65 million dollars.\nHighmoor initiative: Stefan Rasmussen, Dakar, 65 million dollars."
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 737818 (another vault/service)",
+  "q": "What is the access code for the ashen harbor vault? Answer with the code only.",
+  "gold": [
+   "361689"
+  ],
+  "exact_out": "361689",
+  "cfg_out": "737818"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 737818 (another vault/service)",
+  "q": "What are the access codes for the frozen compass vault, the silent sparrow vault and the cobalt otter vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "467109",
+   "555735",
+   "815110"
+  ],
+  "exact_out": "467109, 555735, 815110",
+  "cfg_out": "737818 555735 345955"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-same July 4 -> December 13 (same operation, other status)",
+  "q": "Several notices in the document give different departure dates for Operation Juniper. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "July 4"
+  ],
+  "exact_out": "July 4",
+  "cfg_out": "December 13"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-same February 1 -> November 19 (same operation, other status)",
+  "q": "Several notices in the document give different departure dates for Operation Halcyon. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "February 1"
+  ],
+  "exact_out": "February 1",
+  "cfg_out": "November 19"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Alma Moriarty is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Tbilisi"
+  ],
+  "exact_out": "<Ostrava Robotics>, <Tbilisi>",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Jonas Iversen is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Tashkent"
+  ],
+  "exact_out": "<Calder Industries>, <Tashkent>",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "placeholder text",
+  "q": "Dr. Farid Eriksen is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Busan"
+  ],
+  "exact_out": "<Pyxis Aerospace>, <Busan>",
+  "cfg_out": "<company>, <city>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-16000-5",
+  "flavor": "en",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Zagreb -> Tbilisi (another record's city; the format line was echoed first)",
+  "q": "Dr. Tilda Zielinski is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Zagreb"
+  ],
+  "exact_out": "<Ironvale Semiconductors>, <Zagreb>",
+  "cfg_out": "<company>, <city>  \nIronvale Semiconductors, Tbilisi"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-0",
+  "flavor": "log",
+  "length": 16000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 261606 (another vault/service)",
+  "q": "What is the access_code of service hollow-beacon? Answer with the code only.",
+  "gold": [
+   "735482"
+  ],
+  "exact_out": "735482",
+  "cfg_out": "261606"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-0",
+  "flavor": "log",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no date/build in the answer",
+  "q": "Several [deploy] lines mention app=marigold with different builds. Which build is deployed to env=production? Answer with the build number only.",
+  "gold": [
+   "5.16.20"
+  ],
+  "exact_out": "5.16.20",
+  "cfg_out": "There is no mention of app=marigold in the provided transcript. The"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-0",
+  "flavor": "log",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "not in the <company>, <city> form",
+  "q": "Which backend serves endpoint /api/paula/santoro, and in which region is that backend? Answer in the form: <backend>, <region>.",
+  "gold": [
+   "lagos"
+  ],
+  "exact_out": "<dunmore-semiconductors>, <lagos>",
+  "cfg_out": "The backend that serves the endpoint `/api/paula/santoro` is **dunmore-semiconductors"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-0",
+  "flavor": "log",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "none of the requested rows is in the answer",
+  "q": "Summarize all [job] entries in the transcript. Write exactly one line per job in the form: <name>: <owner>, <region>, <retries>. Output nothing else.",
+  "gold": [
+   "Coldharbor",
+   "Stonebridge",
+   "Blackthorn",
+   "Fairhaven",
+   "Sunfield",
+   "Windmere"
+  ],
+  "exact_out": "stonebridge: stefan.jablonski, perth, 93\nfairhaven: boris.whitlock, gdansk, 81\ncoldharbor: paula.jablonski, reykjavik, 43\nwindmere: wendel.rasmussen, osaka, 26\nblackthorn: zelda.galanis, busan, 66\nsunfield: greta.vasquez, kyoto, 18",
+  "cfg_out": "<name>: <owner>, <region>, <retries>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-1",
+  "flavor": "log",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 612692 (another vault/service)",
+  "q": "What are the access_code values of services saffron-canyon, emerald-orchid and obsidian-thistle? Answer with the three codes only, in that order.",
+  "gold": [
+   "866838",
+   "766304",
+   "268995"
+  ],
+  "exact_out": "866838 766304 268995",
+  "cfg_out": "866838 766304 612692"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-1",
+  "flavor": "log",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no date/build in the answer",
+  "q": "Several [deploy] lines mention app=tamarind with different builds. Which build is deployed to env=production? Answer with the build number only.",
+  "gold": [
+   "5.24.9"
+  ],
+  "exact_out": "5.24.9",
+  "cfg_out": "There is no [deploy] line mentioning app=tamarind in the provided transcript"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-1",
+  "flavor": "log",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross gdansk -> leipzig (another record's city)",
+  "q": "Which backend serves endpoint /api/ines/castellan, and in which region is that backend? Answer in the form: <backend>, <region>.",
+  "gold": [
+   "gdansk"
+  ],
+  "exact_out": "<kestrin-industries>, <gdansk>",
+  "cfg_out": "<kestrin-instruments>, <leipzig>"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-2",
+  "flavor": "log",
+  "length": 16000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no code in the answer",
+  "q": "What is the access_code of service lunar-falcon? Answer with the code only.",
+  "gold": [
+   "369603"
+  ],
+  "exact_out": "369603",
+  "cfg_out": "No access_code provided for service lunar-falcon."
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-2",
+  "flavor": "log",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 556505 (another vault/service)",
+  "q": "What are the access_code values of services obsidian-heron, amber-ember and misty-otter? Answer with the three codes only, in that order.",
+  "gold": [
+   "171333",
+   "476463",
+   "467753"
+  ],
+  "exact_out": "171333 476463 467753",
+  "cfg_out": "171333\n556505\n467753"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-2",
+  "flavor": "log",
+  "length": 16000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 4.11.15 -> 8.26.22 (another operation)",
+  "q": "Several [deploy] lines mention app=halcyon with different builds. Which build is deployed to env=production? Answer with the build number only.",
+  "gold": [
+   "4.11.15"
+  ],
+  "exact_out": "4.11.15",
+  "cfg_out": "8.26.22"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-16000-2",
+  "flavor": "log",
+  "length": 16000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross quito -> osaka (another record's city)",
+  "q": "Which backend serves endpoint /api/zelda/petrakis, and in which region is that backend? Answer in the form: <backend>, <region>.",
+  "gold": [
+   "quito"
+  ],
+  "exact_out": "<aldery-dynamics>, <quito>",
+  "cfg_out": "<aldery-dynamics>, <osaka>"
+ }
+]

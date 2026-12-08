@@ -1,0 +1,523 @@
+[
+ {
+  "cfg": "gold_all",
+  "doc": "test-en-64000-0",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Hanoi -> Calgary (another record's city)",
+  "q": "Dr. Oskar Iversen is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Hanoi"
+  ],
+  "exact_out": "Dunmore Instruments, Hanoi",
+  "cfg_out": "Dunmore Instruments, Calgary"
+ },
+ {
+  "cfg": "gold_all",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Kyoto -> Santiago (another record's city)",
+  "q": "Dr. Tilda Moriarty is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Kyoto"
+  ],
+  "exact_out": "Fenwick Shipyards, Kyoto",
+  "cfg_out": "Fenwick Shipyards, Santiago"
+ },
+ {
+  "cfg": "gold_early",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Coldharbor: budget of another row",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Ashgrove",
+   "Brightwater",
+   "Riverbend",
+   "Coldharbor",
+   "Redcliff",
+   "Blackthorn"
+  ],
+  "exact_out": "Brightwater initiative: Lars Whitlock, Antwerp, 88\nRedcliff initiative: Paula Vasquez, Tallinn, 21\nBlackthorn initiative: Alma Eriksen, Lagos, 46\nAshgrove initiative: Mira Montague, Porto, 15\nRiverbend initiative: Clara Whitlock, Nairobi, 65\nColdharbor initiative: Jonas Fairweather, Marrakesh, 24",
+  "cfg_out": "Brightwater initiative: Lars Whitlock, Antwerp, 88\nRedcliff initiative: Paula Vasquez, Tallinn, 21\nBlackthorn initiative: Alma Eriksen, Lagos, 46\nRiverbend initiative: Clara Whitlock, Nairobi, 65\nAshgrove initiative: Mira Montague, Porto, 15\nColdharbor initiative: Jonas Fairweather, Marrakesh, 21"
+ },
+ {
+  "cfg": "gold_early",
+  "doc": "test-en-64000-0",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Hanoi -> Calgary (another record's city)",
+  "q": "Dr. Oskar Iversen is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Hanoi"
+  ],
+  "exact_out": "Dunmore Instruments, Hanoi",
+  "cfg_out": "Dunmore Instruments, Calgary"
+ },
+ {
+  "cfg": "gold_early",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "NM",
+  "detail": "111282 -> 111288",
+  "q": "What are the access codes for the golden glacier vault, the ashen willow vault and the hollow otter vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "235319",
+   "335530",
+   "111282"
+  ],
+  "exact_out": "235319, 335530, 111282",
+  "cfg_out": "235319\n335530\n111288"
+ },
+ {
+  "cfg": "gold_early",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "NM",
+  "detail": "358248 -> 358218",
+  "q": "What are the access codes for the ashen pillar vault, the lunar beacon vault and the golden quarry vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "780995",
+   "889071",
+   "358248"
+  ],
+  "exact_out": "780995, 889071, 358248",
+  "cfg_out": "780995, 889071, 358218"
+ },
+ {
+  "cfg": "gold_early",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Kyoto -> Santiago (another record's city)",
+  "q": "Dr. Tilda Moriarty is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Kyoto"
+  ],
+  "exact_out": "Fenwick Shipyards, Kyoto",
+  "cfg_out": "Fenwick Shipyards, Santiago"
+ },
+ {
+  "cfg": "gold_late",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 307767 (another vault/service)",
+  "q": "What are the access codes for the obsidian pillar vault, the scarlet pillar vault and the emerald sparrow vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "971840",
+   "898360",
+   "293089"
+  ],
+  "exact_out": "971840\n898360\n293089",
+  "cfg_out": "307767\n898360\n293089"
+ },
+ {
+  "cfg": "gold_late",
+  "doc": "test-en-64000-0",
+  "flavor": "en",
+  "length": 64000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no code in the answer",
+  "q": "What is the access code for the silent lagoon vault? Answer with the code only.",
+  "gold": [
+   "555981"
+  ],
+  "exact_out": "555981",
+  "cfg_out": "The document does not contain information about a \"silent lagoon vault.\" It does"
+ },
+ {
+  "cfg": "gold_late",
+  "doc": "test-en-64000-0",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 368937 (another vault/service)",
+  "q": "What are the access codes for the cobalt beacon vault, the obsidian meadow vault and the rustic anvil vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "875870",
+   "470528",
+   "850705"
+  ],
+  "exact_out": "875870\n470528\n850705",
+  "cfg_out": "875870\n470528\n368937"
+ },
+ {
+  "cfg": "gold_late",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 285843 (another vault/service)",
+  "q": "What are the access codes for the misty anvil vault, the frozen quarry vault and the crimson harbor vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "901112",
+   "754404",
+   "914224"
+  ],
+  "exact_out": "901112, 754404, 914224",
+  "cfg_out": "754404, 285843, 914224"
+ },
+ {
+  "cfg": "gold_late",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 920829 (another vault/service)",
+  "q": "What are the access codes for the ashen pillar vault, the lunar beacon vault and the golden quarry vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "780995",
+   "889071",
+   "358248"
+  ],
+  "exact_out": "780995, 889071, 358248",
+  "cfg_out": "780995, 920829, 358248"
+ },
+ {
+  "cfg": "oracle",
+  "doc": "test-en-64000-0",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Hanoi -> Calgary (another record's city)",
+  "q": "Dr. Oskar Iversen is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Hanoi"
+  ],
+  "exact_out": "Dunmore Instruments, Hanoi",
+  "cfg_out": "Dunmore Instruments, Calgary"
+ },
+ {
+  "cfg": "oracle",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Kyoto -> Santiago (another record's city)",
+  "q": "Dr. Tilda Moriarty is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Kyoto"
+  ],
+  "exact_out": "Fenwick Shipyards, Kyoto",
+  "cfg_out": "Fenwick Shipyards, Santiago"
+ },
+ {
+  "cfg": "plain",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 307767 (another vault/service)",
+  "q": "What are the access codes for the obsidian pillar vault, the scarlet pillar vault and the emerald sparrow vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "971840",
+   "898360",
+   "293089"
+  ],
+  "exact_out": "971840\n898360\n293089",
+  "cfg_out": "307767\n898360\n293089"
+ },
+ {
+  "cfg": "plain",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Coldharbor: budget of another row",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Ashgrove",
+   "Brightwater",
+   "Riverbend",
+   "Coldharbor",
+   "Redcliff",
+   "Blackthorn"
+  ],
+  "exact_out": "Brightwater initiative: Lars Whitlock, Antwerp, 88\nRedcliff initiative: Paula Vasquez, Tallinn, 21\nBlackthorn initiative: Alma Eriksen, Lagos, 46\nAshgrove initiative: Mira Montague, Porto, 15\nRiverbend initiative: Clara Whitlock, Nairobi, 65\nColdharbor initiative: Jonas Fairweather, Marrakesh, 24",
+  "cfg_out": "Brightwater initiative: Lars Whitlock, Antwerp, 88\nRedcliff initiative: Paula Vasquez, Tallinn, 21\nBlackthorn initiative: Alma Eriksen, Lagos, 46\nAshgrove initiative: Mira Montague, Porto, 15\nRiverbend initiative: Clara Whitlock, Nairobi, 65\nColdharbor initiative: Jonas Fairweather, Marrakesh, 21"
+ },
+ {
+  "cfg": "plain",
+  "doc": "test-en-64000-0",
+  "flavor": "en",
+  "length": 64000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no code in the answer",
+  "q": "What is the access code for the silent lagoon vault? Answer with the code only.",
+  "gold": [
+   "555981"
+  ],
+  "exact_out": "555981",
+  "cfg_out": "The document does not contain information about a \"silent lagoon vault.\" It does"
+ },
+ {
+  "cfg": "plain",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 285843 (another vault/service)",
+  "q": "What are the access codes for the misty anvil vault, the frozen quarry vault and the crimson harbor vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "901112",
+   "754404",
+   "914224"
+  ],
+  "exact_out": "901112, 754404, 914224",
+  "cfg_out": "754404\n285843\n914224"
+ },
+ {
+  "cfg": "plain",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "NM",
+  "detail": "111282 -> 111284",
+  "q": "What are the access codes for the golden glacier vault, the ashen willow vault and the hollow otter vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "235319",
+   "335530",
+   "111282"
+  ],
+  "exact_out": "235319, 335530, 111282",
+  "cfg_out": "235319\n335530\n111284"
+ },
+ {
+  "cfg": "plain",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 920829 (another vault/service)",
+  "q": "What are the access codes for the ashen pillar vault, the lunar beacon vault and the golden quarry vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "780995",
+   "889071",
+   "358248"
+  ],
+  "exact_out": "780995, 889071, 358248",
+  "cfg_out": "780995, 920829, 358218"
+ },
+ {
+  "cfg": "plain",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Dakar -> Turin (another record's city)",
+  "q": "Dr. Alma Jablonski is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Dakar"
+  ],
+  "exact_out": "Kestrin Laboratories, Dakar",
+  "cfg_out": "Kestrin Laboratories, Turin"
+ },
+ {
+  "cfg": "rand_all",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 307767 (another vault/service)",
+  "q": "What are the access codes for the obsidian pillar vault, the scarlet pillar vault and the emerald sparrow vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "971840",
+   "898360",
+   "293089"
+  ],
+  "exact_out": "971840\n898360\n293089",
+  "cfg_out": "307767\n898360\n293089"
+ },
+ {
+  "cfg": "rand_all",
+  "doc": "test-en-16000-0",
+  "flavor": "en",
+  "length": 16000,
+  "type": "F",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Coldharbor: budget of another row",
+  "q": "Summarize all the project briefs (\"initiatives\") mentioned in the document. Write exactly one line per initiative in the form: <initiative name>: <director>, <city>, <budget in million dollars>. Output nothing else.",
+  "gold": [
+   "Ashgrove",
+   "Brightwater",
+   "Riverbend",
+   "Coldharbor",
+   "Redcliff",
+   "Blackthorn"
+  ],
+  "exact_out": "Brightwater initiative: Lars Whitlock, Antwerp, 88\nRedcliff initiative: Paula Vasquez, Tallinn, 21\nBlackthorn initiative: Alma Eriksen, Lagos, 46\nAshgrove initiative: Mira Montague, Porto, 15\nRiverbend initiative: Clara Whitlock, Nairobi, 65\nColdharbor initiative: Jonas Fairweather, Marrakesh, 24",
+  "cfg_out": "Brightwater initiative: Lars Whitlock, Antwerp, 88\nRedcliff initiative: Paula Vasquez, Tallinn, 21\nBlackthorn initiative: Alma Eriksen, Lagos, 46\nAshgrove initiative: Mira Montague, Porto, 15\nRiverbend initiative: Clara Whitlock, Nairobi, 65\nColdharbor initiative: Jonas Fairweather, Marrakesh, 21"
+ },
+ {
+  "cfg": "rand_all",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 285843 (another vault/service)",
+  "q": "What are the access codes for the misty anvil vault, the frozen quarry vault and the crimson harbor vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "901112",
+   "754404",
+   "914224"
+  ],
+  "exact_out": "901112, 754404, 914224",
+  "cfg_out": "754404\n285843\n914224"
+ },
+ {
+  "cfg": "rand_all",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "NM",
+  "detail": "890970 -> 890971",
+  "q": "What are the access codes for the misty compass vault, the midnight otter vault and the lunar orchid vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "227994",
+   "890970",
+   "282768"
+  ],
+  "exact_out": "227994\n890970\n282768",
+  "cfg_out": "227994\n890971\n282768"
+ },
+ {
+  "cfg": "rand_all",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "NM",
+  "detail": "111282 -> 111284",
+  "q": "What are the access codes for the golden glacier vault, the ashen willow vault and the hollow otter vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "235319",
+   "335530",
+   "111282"
+  ],
+  "exact_out": "235319, 335530, 111282",
+  "cfg_out": "235319, 335530, 111284"
+ },
+ {
+  "cfg": "rand_all",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 920829 (another vault/service)",
+  "q": "What are the access codes for the ashen pillar vault, the lunar beacon vault and the golden quarry vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "780995",
+   "889071",
+   "358248"
+  ],
+  "exact_out": "780995, 889071, 358248",
+  "cfg_out": "780995, 920829, 358218"
+ },
+ {
+  "cfg": "rand_all",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "I",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross Dakar -> Turin (another record's city)",
+  "q": "Dr. Alma Jablonski is the chief engineer of which company, and in which city is the headquarters of that company? Answer in the form: <company>, <city>.",
+  "gold": [
+   "Dakar"
+  ],
+  "exact_out": "Kestrin Laboratories, Dakar",
+  "cfg_out": "Kestrin Laboratories, Turin"
+ }
+]

@@ -1,0 +1,482 @@
+[
+{
+"text": "synthlog",
+"setting": "exact_rerun",
+"bucket": "<1",
+"positions": 16428,
+"share": 0.5013580736716818,
+"mean_exact_nll": 0.07476393625988727,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "synthlog",
+"setting": "exact_rerun",
+"bucket": "1–3",
+"positions": 12150,
+"share": 0.3707998901333659,
+"mean_exact_nll": 2.259226430051121,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "synthlog",
+"setting": "exact_rerun",
+"bucket": "3–9",
+"positions": 2811,
+"share": 0.08578753013702811,
+"mean_exact_nll": 4.785513192977145,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "synthlog",
+"setting": "exact_rerun",
+"bucket": ">9",
+"positions": 1378,
+"share": 0.04205450605792413,
+"mean_exact_nll": 14.852201277008943,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "synthlog",
+"setting": "noise006",
+"bucket": "<1",
+"positions": 16428,
+"share": 0.5013580736716818,
+"mean_exact_nll": 0.07476393625988727,
+"mean_change": 0.0668762490681461,
+"contribution": 0.03352894740719334
+},
+{
+"text": "synthlog",
+"setting": "noise006",
+"bucket": "1–3",
+"positions": 12150,
+"share": 0.3707998901333659,
+"mean_exact_nll": 2.259226430051121,
+"mean_change": 0.048627490995858065,
+"contribution": 0.018031068318725408
+},
+{
+"text": "synthlog",
+"setting": "noise006",
+"bucket": "3–9",
+"positions": 2811,
+"share": 0.08578753013702811,
+"mean_exact_nll": 4.785513192977145,
+"mean_change": 0.10789751600991378,
+"contribution": 0.00925626140641095
+},
+{
+"text": "synthlog",
+"setting": "noise006",
+"bucket": ">9",
+"positions": 1378,
+"share": 0.04205450605792413,
+"mean_exact_nll": 14.852201277008943,
+"mean_change": -0.4310439547084511,
+"contribution": -0.018127340604518132
+},
+{
+"text": "synthlog",
+"setting": "q8g32",
+"bucket": "<1",
+"positions": 16428,
+"share": 0.5013580736716818,
+"mean_exact_nll": 0.07476393625988727,
+"mean_change": 0.0705630180005658,
+"contribution": 0.035377338777223884
+},
+{
+"text": "synthlog",
+"setting": "q8g32",
+"bucket": "1–3",
+"positions": 12150,
+"share": 0.3707998901333659,
+"mean_exact_nll": 2.259226430051121,
+"mean_change": 0.05277681237498958,
+"contribution": 0.0195696362302354
+},
+{
+"text": "synthlog",
+"setting": "q8g32",
+"bucket": "3–9",
+"positions": 2811,
+"share": 0.08578753013702811,
+"mean_exact_nll": 4.785513192977145,
+"mean_change": 0.18134061837786894,
+"contribution": 0.015556763764158744
+},
+{
+"text": "synthlog",
+"setting": "q8g32",
+"bucket": ">9",
+"positions": 1378,
+"share": 0.04205450605792413,
+"mean_exact_nll": 14.852201277008943,
+"mean_change": -0.11799861790510972,
+"contribution": -0.004962373591517112
+},
+{
+"text": "synthlog",
+"setting": "B64m10k16W256a1u",
+"bucket": "<1",
+"positions": 16428,
+"share": 0.5013580736716818,
+"mean_exact_nll": 0.07476393625988727,
+"mean_change": 1.2075332829399763,
+"contribution": 0.6054065606292285
+},
+{
+"text": "synthlog",
+"setting": "B64m10k16W256a1u",
+"bucket": "1–3",
+"positions": 12150,
+"share": 0.3707998901333659,
+"mean_exact_nll": 2.259226430051121,
+"mean_change": 0.606264565620577,
+"contribution": 0.22480283432386272
+},
+{
+"text": "synthlog",
+"setting": "B64m10k16W256a1u",
+"bucket": "3–9",
+"positions": 2811,
+"share": 0.08578753013702811,
+"mean_exact_nll": 4.785513192977145,
+"mean_change": 1.8180437896414068,
+"contribution": 0.15596548639429897
+},
+{
+"text": "synthlog",
+"setting": "B64m10k16W256a1u",
+"bucket": ">9",
+"positions": 1378,
+"share": 0.04205450605792413,
+"mean_exact_nll": 14.852201277008943,
+"mean_change": 0.3729173750972171,
+"contribution": 0.015682856010131082
+},
+{
+"text": "synthlog",
+"setting": "B64m4k8W256a1u",
+"bucket": "<1",
+"positions": 16428,
+"share": 0.5013580736716818,
+"mean_exact_nll": 0.07476393625988727,
+"mean_change": 2.5940821825499367,
+"contribution": 1.3005640459892684
+},
+{
+"text": "synthlog",
+"setting": "B64m4k8W256a1u",
+"bucket": "1–3",
+"positions": 12150,
+"share": 0.3707998901333659,
+"mean_exact_nll": 2.259226430051121,
+"mean_change": 1.395706326032273,
+"contribution": 0.5175277523512106
+},
+{
+"text": "synthlog",
+"setting": "B64m4k8W256a1u",
+"bucket": "3–9",
+"positions": 2811,
+"share": 0.08578753013702811,
+"mean_exact_nll": 4.785513192977145,
+"mean_change": 3.5732959878761448,
+"contribution": 0.30654423724844637
+},
+{
+"text": "synthlog",
+"setting": "B64m4k8W256a1u",
+"bucket": ">9",
+"positions": 1378,
+"share": 0.04205450605792413,
+"mean_exact_nll": 14.852201277008943,
+"mean_change": 2.3539228465224387,
+"contribution": 0.09899306260896391
+},
+{
+"text": "synthlog",
+"setting": "q4g32",
+"bucket": "<1",
+"positions": 16428,
+"share": 0.5013580736716818,
+"mean_exact_nll": 0.07476393625988727,
+"mean_change": 0.053787573071497834,
+"contribution": 0.026966834022600982
+},
+{
+"text": "synthlog",
+"setting": "q4g32",
+"bucket": "1–3",
+"positions": 12150,
+"share": 0.3707998901333659,
+"mean_exact_nll": 2.259226430051121,
+"mean_change": -0.039130443307596366,
+"contribution": -0.014509564079326636
+},
+{
+"text": "synthlog",
+"setting": "q4g32",
+"bucket": "3–9",
+"positions": 2811,
+"share": 0.08578753013702811,
+"mean_exact_nll": 4.785513192977145,
+"mean_change": -1.453878055370307,
+"contribution": -0.12472460749064404
+},
+{
+"text": "synthlog",
+"setting": "q4g32",
+"bucket": ">9",
+"positions": 1378,
+"share": 0.04205450605792413,
+"mean_exact_nll": 14.852201277008943,
+"mean_change": -6.309443366154909,
+"contribution": -0.2653405242640908
+},
+{
+"text": "lh_ssh",
+"setting": "exact_rerun",
+"bucket": "<1",
+"positions": 32122,
+"share": 0.9803155613879818,
+"mean_exact_nll": 0.007770400220662274,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "lh_ssh",
+"setting": "exact_rerun",
+"bucket": "1–3",
+"positions": 571,
+"share": 0.017426068910794398,
+"mean_exact_nll": 2.0721590990778025,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "lh_ssh",
+"setting": "exact_rerun",
+"bucket": "3–9",
+"positions": 67,
+"share": 0.002044740134891812,
+"mean_exact_nll": 4.369824395250919,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "lh_ssh",
+"setting": "exact_rerun",
+"bucket": ">9",
+"positions": 7,
+"share": 0.00021362956633198035,
+"mean_exact_nll": 11.361001287187849,
+"mean_change": 0.0,
+"contribution": 0.0
+},
+{
+"text": "lh_ssh",
+"setting": "noise006",
+"bucket": "<1",
+"positions": 32122,
+"share": 0.9803155613879818,
+"mean_exact_nll": 0.007770400220662274,
+"mean_change": 0.0006643995661258124,
+"contribution": 0.0006513212336525574
+},
+{
+"text": "lh_ssh",
+"setting": "noise006",
+"bucket": "1–3",
+"positions": 571,
+"share": 0.017426068910794398,
+"mean_exact_nll": 2.0721590990778025,
+"mean_change": -0.014181657870228348,
+"contribution": -0.0002471305473159089
+},
+{
+"text": "lh_ssh",
+"setting": "noise006",
+"bucket": "3–9",
+"positions": 67,
+"share": 0.002044740134891812,
+"mean_exact_nll": 4.369824395250919,
+"mean_change": -0.03523136430711889,
+"contribution": -7.203898460576083e-05
+},
+{
+"text": "lh_ssh",
+"setting": "noise006",
+"bucket": ">9",
+"positions": 7,
+"share": 0.00021362956633198035,
+"mean_exact_nll": 11.361001287187849,
+"mean_change": -2.1777849878583635,
+"contribution": -0.0004652392625204793
+},
+{
+"text": "lh_ssh",
+"setting": "q8g32",
+"bucket": "<1",
+"positions": 32122,
+"share": 0.9803155613879818,
+"mean_exact_nll": 0.007770400220662274,
+"mean_change": 0.0008417840064962835,
+"contribution": 0.0008252139608958286
+},
+{
+"text": "lh_ssh",
+"setting": "q8g32",
+"bucket": "1–3",
+"positions": 571,
+"share": 0.017426068910794398,
+"mean_exact_nll": 2.0721590990778025,
+"mean_change": -0.027010807069834,
+"contribution": -0.0004706921853350998
+},
+{
+"text": "lh_ssh",
+"setting": "q8g32",
+"bucket": "3–9",
+"positions": 67,
+"share": 0.002044740134891812,
+"mean_exact_nll": 4.369824395250919,
+"mean_change": -0.001673933285385815,
+"contribution": -3.4227585717596855e-06
+},
+{
+"text": "lh_ssh",
+"setting": "q8g32",
+"bucket": ">9",
+"positions": 7,
+"share": 0.00021362956633198035,
+"mean_exact_nll": 11.361001287187849,
+"mean_change": -2.822089740208217,
+"contribution": -0.0006028818073506125
+},
+{
+"text": "lh_ssh",
+"setting": "B64m10k16W256a1u",
+"bucket": "<1",
+"positions": 32122,
+"share": 0.9803155613879818,
+"mean_exact_nll": 0.007770400220662274,
+"mean_change": 0.02052182906205523,
+"contribution": 0.020117868377676876
+},
+{
+"text": "lh_ssh",
+"setting": "B64m10k16W256a1u",
+"bucket": "1–3",
+"positions": 571,
+"share": 0.017426068910794398,
+"mean_exact_nll": 2.0721590990778025,
+"mean_change": -0.03978118427177209,
+"contribution": -0.0006932296584729106
+},
+{
+"text": "lh_ssh",
+"setting": "B64m10k16W256a1u",
+"bucket": "3–9",
+"positions": 67,
+"share": 0.002044740134891812,
+"mean_exact_nll": 4.369824395250919,
+"mean_change": 0.009299465640597462,
+"contribution": 1.9014990628377026e-05
+},
+{
+"text": "lh_ssh",
+"setting": "B64m10k16W256a1u",
+"bucket": ">9",
+"positions": 7,
+"share": 0.00021362956633198035,
+"mean_exact_nll": 11.361001287187849,
+"mean_change": -1.6485018547890442,
+"contribution": -0.00035216873633604875
+},
+{
+"text": "lh_ssh",
+"setting": "B64m4k8W256a1u",
+"bucket": "<1",
+"positions": 32122,
+"share": 0.9803155613879818,
+"mean_exact_nll": 0.007770400220662274,
+"mean_change": 0.05361592444101861,
+"contribution": 0.052560525067732775
+},
+{
+"text": "lh_ssh",
+"setting": "B64m4k8W256a1u",
+"bucket": "1–3",
+"positions": 571,
+"share": 0.017426068910794398,
+"mean_exact_nll": 2.0721590990778025,
+"mean_change": -0.004989377850853804,
+"contribution": -8.694524225096964e-05
+},
+{
+"text": "lh_ssh",
+"setting": "B64m4k8W256a1u",
+"bucket": "3–9",
+"positions": 67,
+"share": 0.002044740134891812,
+"mean_exact_nll": 4.369824395250919,
+"mean_change": 0.034989439215121876,
+"contribution": 7.154431066051716e-05
+},
+{
+"text": "lh_ssh",
+"setting": "B64m4k8W256a1u",
+"bucket": ">9",
+"positions": 7,
+"share": 0.00021362956633198035,
+"mean_exact_nll": 11.361001287187849,
+"mean_change": -3.336086844626282,
+"contribution": -0.0007126867858633373
+},
+{
+"text": "lh_ssh",
+"setting": "q4g32",
+"bucket": "<1",
+"positions": 32122,
+"share": 0.9803155613879818,
+"mean_exact_nll": 0.007770400220662274,
+"mean_change": 0.00035558845913271134,
+"contribution": 0.0003485888999377713
+},
+{
+"text": "lh_ssh",
+"setting": "q4g32",
+"bucket": "1–3",
+"positions": 571,
+"share": 0.017426068910794398,
+"mean_exact_nll": 2.0721590990778025,
+"mean_change": -0.028612919138620005,
+"contribution": -0.0004986107006485801
+},
+{
+"text": "lh_ssh",
+"setting": "q4g32",
+"bucket": "3–9",
+"positions": 67,
+"share": 0.002044740134891812,
+"mean_exact_nll": 4.369824395250919,
+"mean_change": -0.053198994174269515,
+"contribution": -0.00010877811852400456
+},
+{
+"text": "lh_ssh",
+"setting": "q4g32",
+"bucket": ">9",
+"positions": 7,
+"share": 0.00021362956633198035,
+"mean_exact_nll": 11.361001287187849,
+"mean_change": -4.086647470356963,
+"contribution": -0.0008730287268440425
+}
+]

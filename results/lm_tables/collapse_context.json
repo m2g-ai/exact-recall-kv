@@ -1,0 +1,105 @@
+{
+ "lh_ssh": {
+  "context": {
+   "stretch": [
+    46976,
+    47488
+   ],
+   "full": {
+    "context": 46976,
+    "nll9": 119,
+    "mean_nll": 3.835977554321289,
+    "repeat_pairs": 512
+   },
+   "ctx1024": {
+    "context": 1024,
+    "nll9": 73,
+    "mean_nll": 3.0698294639587402,
+    "repeat_pairs": 357
+   },
+   "ctx4096": {
+    "context": 4096,
+    "nll9": 21,
+    "mean_nll": 1.0458673238754272,
+    "repeat_pairs": 492
+   },
+   "ctx16384": {
+    "context": 16384,
+    "nll9": 139,
+    "mean_nll": 4.696462154388428,
+    "repeat_pairs": 508
+   },
+   "ctx32768": {
+    "context": 32768,
+    "nll9": 108,
+    "mean_nll": 3.6815738677978516,
+    "repeat_pairs": 510
+   }
+  },
+  "chunks": {
+   "256 (guarded, as all other runs)": {
+    "nll9": 4094,
+    "mean_nll": 2.241384744644165,
+    "top1_same_as_base": 1.0
+   },
+   "256 guarded, again": {
+    "nll9": 4094,
+    "mean_nll": 2.237199306488037,
+    "top1_same_as_base": 0.9477828302865688
+   },
+   "64": {
+    "nll9": 4066,
+    "mean_nll": 2.252265453338623,
+    "top1_same_as_base": 0.9172643208105716
+   },
+   "256": {
+    "nll9": 4107,
+    "mean_nll": 2.250183343887329,
+    "top1_same_as_base": 0.9288003173924986
+   },
+   "1024": {
+    "nll9": 4124,
+    "mean_nll": 2.253065824508667,
+    "top1_same_as_base": 0.913327433088168
+   }
+  }
+ },
+ "lh_linux": {
+  "context": {
+   "stretch": [
+    51264,
+    51776
+   ],
+   "full": {
+    "context": 51264,
+    "nll9": 99,
+    "mean_nll": 3.6431491374969482,
+    "repeat_pairs": 478
+   },
+   "ctx1024": {
+    "context": 1024,
+    "nll9": 21,
+    "mean_nll": 0.9277132749557495,
+    "repeat_pairs": 368
+   },
+   "ctx4096": {
+    "context": 4096,
+    "nll9": 145,
+    "mean_nll": 5.218949317932129,
+    "repeat_pairs": 398
+   },
+   "ctx16384": {
+    "context": 16384,
+    "nll9": 74,
+    "mean_nll": 2.821707248687744,
+    "repeat_pairs": 475
+   },
+   "ctx32768": {
+    "context": 32768,
+    "nll9": 149,
+    "mean_nll": 5.295538425445557,
+    "repeat_pairs": 478
+   }
+  }
+ }
+}

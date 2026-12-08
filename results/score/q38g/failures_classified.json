@@ -1,0 +1,144 @@
+[
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-64000-0",
+  "flavor": "en",
+  "length": 64000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "no code in the answer",
+  "q": "What is the access code for the silent lagoon vault? Answer with the code only.",
+  "gold": [
+   "555981"
+  ],
+  "exact_out": "555981",
+  "cfg_out": "The access code for the silent lagoon vault is not mentioned in the document."
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-cross 718436 (another vault/service)",
+  "q": "What are the access codes for the misty compass vault, the midnight otter vault and the lunar orchid vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "227994",
+   "890970",
+   "282768"
+  ],
+  "exact_out": "227994, 890970, 282768",
+  "cfg_out": "227994, 890970, 718436"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "OV",
+  "detail": "answer cut off inside the gold value (111282 -> 11128 at the end of the output)",
+  "q": "What are the access codes for the golden glacier vault, the ashen willow vault and the hollow otter vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "235319",
+   "335530",
+   "111282"
+  ],
+  "exact_out": "235319, 335530, 111282",
+  "cfg_out": "235319, 335530, 11128"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-64000-1",
+  "flavor": "en",
+  "length": 64000,
+  "type": "M",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "NM",
+  "detail": "358248 -> 358224",
+  "q": "What are the access codes for the ashen pillar vault, the lunar beacon vault and the golden quarry vault? Answer with the three codes only, in that order.",
+  "gold": [
+   "780995",
+   "889071",
+   "358248"
+  ],
+  "exact_out": "780995, 889071, 358248",
+  "cfg_out": "780995, 889071, 358224"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-64000-2",
+  "flavor": "en",
+  "length": 64000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-same December 21 -> June 3 (same operation, other status)",
+  "q": "Several notices in the document give different departure dates for Operation Obelisk. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "December 21"
+  ],
+  "exact_out": "December 21",
+  "cfg_out": "June 3"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-en-64000-3",
+  "flavor": "en",
+  "length": 64000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-same January 26 -> October 9 (same operation, other status)",
+  "q": "Several notices in the document give different departure dates for Operation Obelisk. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "January 26"
+  ],
+  "exact_out": "January 26",
+  "cfg_out": "October 9"
+ },
+ {
+  "cfg": "B64m4k8W256a1u",
+  "doc": "test-log-64000-1",
+  "flavor": "log",
+  "length": 64000,
+  "type": "S",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "FV",
+  "detail": "code 436435 is not in the document",
+  "q": "What is the access_code of service amber-anvil? Answer with the code only.",
+  "gold": [
+   "437675"
+  ],
+  "exact_out": "437675",
+  "cfg_out": "436435"
+ },
+ {
+  "cfg": "q4g32",
+  "doc": "test-en-64000-2",
+  "flavor": "en",
+  "length": 64000,
+  "type": "D",
+  "exact_ok": true,
+  "cfg_ok": false,
+  "cat": "DS",
+  "detail": "DS-same November 23 -> March 16 (same operation, other status)",
+  "q": "Several notices in the document give different departure dates for Operation Halcyon. Which departure date has the status \"final and confirmed\"? Answer with the date only.",
+  "gold": [
+   "November 23"
+  ],
+  "exact_out": "November 23",
+  "cfg_out": "March 16"
+ }
+]
